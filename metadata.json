@@ -1,0 +1,8 @@
+{
+  "name": "Nugget - Daily Audio Mentor",
+  "description": "A micro-learning platform connecting ambitious professionals with 5-minute audio mentorship clips.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
